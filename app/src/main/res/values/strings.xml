@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">Career Jyotish</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_interview">Muhurta</string>
+    <string name="nav_hr">HR Timing</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Demo Disclaimer -->
+    <string name="demo_badge_short">DEMO DATA</string>
+    <string name="demo_banner_title">Simulated Demonstration Astrology</string>
+    <string name="demo_banner_body">All planetary positions, Muhurta scores, and Panchang timings shown here are deterministic demo data for exploration—not live ephemeris calculations.</string>
+    <string name="demo_profile_note">Demo Chart Approximation · Edits locally recalculate sample insights.</string>
+    <string name="demo_muhurta_note">Demo Muhurta Engine · Simulated scores for interview planning</string>
+    <string name="demo_hr_note">Demo Outreach Windows · Sample Hora &amp; Rahu Kaal guidance</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_greeting_prefix">Namaste,</string>
+    <string name="home_hero_subtitle">Your Vedic career alignment &amp; auspicious scheduling desk</string>
+    <string name="home_career_index_label">Career Strength</string>
+    <string name="home_index_demo_caption">Demo Index</string>
+    <string name="home_section_today">Today\'s Highlights</string>
+    <string name="home_shubh_window">Shubh Window</string>
+    <string name="home_avoid_window">Rahu Kaal</string>
+    <string name="home_ruling_planet">Ruling Planet</string>
+    <string name="home_section_explore">Explore Planners</string>
+    <string name="home_card_interview_title">Interview Muhurta</string>
+    <string name="home_card_interview_desc">Ranked auspicious slots for screening, technical &amp; panel rounds.</string>
+    <string name="home_card_hr_title">HR Communication</string>
+    <string name="home_card_hr_desc">Optimal email, follow-up &amp; salary reply timing windows.</string>
+    <string name="home_card_profile_title">Birth Profile</string>
+    <string name="home_card_profile_desc">Edit birth details &amp; preview your demo Kundali diamond chart.</string>
+    <string name="home_section_panchang">Today\'s Career Panchang</string>
+    <string name="home_section_saved">Saved Shortlist</string>
+    <string name="home_saved_empty">No saved timings yet. Bookmark an Interview Muhurta or HR window to keep it handy here.</string>
+    <string name="home_open_planner">Open planner</string>
+
+    <!-- Interview Muhurta -->
+    <string name="interview_title">Interview Muhurta</string>
+    <string name="interview_subtitle">Auspicious scheduling windows for key hiring rounds</string>
+    <string name="interview_check_slot">Check a Proposed Slot</string>
+    <string name="interview_check_slot_desc">Evaluate any custom interview time against demo Hora &amp; Rahu Kaal.</string>
+    <string name="interview_slot_time_label">Proposed Start Time</string>
+    <string name="interview_slot_round_label">Interview Round</string>
+    <string name="interview_slot_evaluate">Evaluate Slot</string>
+    <string name="interview_slot_close">Close</string>
+    <string name="interview_section_windows">Recommended Windows</string>
+    <string name="interview_prep_guidance">Preparation Guidance</string>
+    <string name="interview_caution_prefix">Caution:</string>
+    <string name="interview_save_cd">Bookmark timing window</string>
+    <string name="interview_unsave_cd">Remove bookmarked timing window</string>
+    <string name="interview_saved_toast">Saved to your shortlist</string>
+    <string name="interview_removed_toast">Removed from shortlist</string>
+
+    <!-- HR Timing -->
+    <string name="hr_title">HR Timing</string>
+    <string name="hr_subtitle">High-clarity windows for recruiter outreach &amp; replies</string>
+    <string name="hr_timeline_title">Daily Communication Energy Bar</string>
+    <string name="hr_timeline_subtitle">6:00 AM – 9:00 PM · Golden peaks indicate clearer response flow</string>
+    <string name="hr_legend_peak">Peak</string>
+    <string name="hr_legend_good">Steady</string>
+    <string name="hr_legend_avoid">Avoid</string>
+    <string name="hr_section_windows">Best Sending Windows</string>
+    <string name="hr_copy_subject">Copy starter</string>
+    <string name="hr_copied_toast">Subject starter copied</string>
+    <string name="hr_section_cadence">Outreach Cadence Guide</string>
+
+    <!-- Birth Profile -->
+    <string name="profile_title">Birth Profile</string>
+    <string name="profile_subtitle">Edit birth details to recalculate your demo career chart</string>
+    <string name="profile_chart_title">Demo Rashi Chart (North Indian)</string>
+    <string name="profile_chart_subtitle">10th House highlights career karma &amp; authority</string>
+    <string name="profile_section_derived">Calculated Demo Snapshot</string>
+    <string name="profile_section_edit">Birth &amp; Career Details</string>
+    <string name="profile_full_name">Full Name</string>
+    <string name="profile_birth_date">Date of Birth</string>
+    <string name="profile_birth_time">Time of Birth</string>
+    <string name="profile_birth_city">Birth City</string>
+    <string name="profile_timezone">Timezone</string>
+    <string name="profile_target_role">Target Role / Focus</string>
+    <string name="profile_experience">Experience Level</string>
+    <string name="profile_save_btn">Save &amp; Recalculate Demo</string>
+    <string name="profile_reset_btn">Reset to Demo Profile</string>
+    <string name="profile_saved_toast">Birth profile saved · Demo readings updated</string>
+    <string name="profile_reset_toast">Restored default demo birth profile</string>
+    <string name="profile_name_error">Please enter a name to personalize your chart.</string>
+    <string name="profile_city_error">Please enter a birth city.</string>
+    <string name="profile_appearance">App Appearance</string>
+
+    <!-- General Content Descriptions -->
+    <string name="cd_celestial_banner">Celestial astrolabe horizon illustration</string>
+    <string name="cd_birth_chart_art">Geometric Vedic mandala artwork</string>
+    <string name="cd_demo_info">Demo data information</string>
+    <string name="cd_pick_date">Choose date of birth</string>
+    <string name="cd_pick_time">Choose time of birth</string>
+    <string name="cd_copy_subject">Copy email subject starter</string>
+    <string name="cd_expand_details">Toggle timing details</string>
+    <string name="cd_remove_saved">Remove saved item</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Cancel</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Career Jyotish",
+  "description": "Vedic career astrology companion with birth profile, interview muhurta planner, and HR communication timing using clearly labelled demo data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
